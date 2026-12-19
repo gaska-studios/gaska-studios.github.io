@@ -274,11 +274,6 @@
       background: var(--live);
     }
 
-    .badge-dev {
-      background: #f1f5f9;
-      color: var(--text-secondary);
-    }
-
     .card h3 {
       margin: 2px 0 0;
       font-size: 1.12rem;
@@ -305,13 +300,6 @@
 
     .card-link:hover {
       color: var(--accent-hover);
-    }
-
-    .card-status {
-      margin-top: 8px;
-      font-size: 0.85rem;
-      font-weight: 500;
-      color: var(--text-muted);
     }
 
     /* Contact Card */
@@ -439,7 +427,7 @@
       <div class="container">
         <div class="section-head">
           <h2>Our games</h2>
-          <p>Current releases and projects in development.</p>
+          <p>Playable right in your browser.</p>
         </div>
 
         <div class="games-grid">
@@ -456,20 +444,24 @@
 
           <article class="card">
             <div class="card-top">
-              <span class="badge badge-dev">In development</span>
+              <span class="badge badge-live">Live</span>
             </div>
             <h3>Ketua RT</h3>
             <p>Step into the role of a neighborhood leader managing residents, budgets, and everyday community life.</p>
-            <span class="card-status">Coming soon</span>
+            <a href="https://ketua-rt.mbagasah.workers.dev" target="_blank" rel="noopener noreferrer" class="card-link">
+              Play now <span aria-hidden="true">&rarr;</span>
+            </a>
           </article>
 
           <article class="card">
             <div class="card-top">
-              <span class="badge badge-dev">In development</span>
+              <span class="badge badge-live">Live</span>
             </div>
             <h3>Semangkuk Mie Ayam</h3>
             <p>Run a humble chicken noodle stall. Serve warm bowls, keep customers happy, and grow your cart.</p>
-            <span class="card-status">Coming soon</span>
+            <a href="https://semangkuk-mie-ayam.pages.dev" target="_blank" rel="noopener noreferrer" class="card-link">
+              Play now <span aria-hidden="true">&rarr;</span>
+            </a>
           </article>
         </div>
       </div>
